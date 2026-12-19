@@ -1,10 +1,10 @@
 {
-    "last_update": "2026-12-19 02:10:04",
-    "usdt_balance": 280.1392197850972,
-    "btc_position": 0.0,
-    "entry_price": 0.0,
-    "sl_price": 0.0,
-    "tp_price": 0.0,
-    "total_trades": 66,
-    "layers": 0
+    "last_update": "2026-12-19 07:49:46",
+    "usdt_balance": 182.0904928603132,
+    "btc_position": 0.0020762643651880863,
+    "entry_price": 47176.4,
+    "sl_price": 47009.84857142857,
+    "tp_price": 47500.25,
+    "total_trades": 67,
+    "layers": 1
 }
